@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sriram C - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <div class="nav-avatar">SC</div>
+                    <span class="nav-name">Sriram C</span>
+                </div>
+                
+                <div class="nav-menu desktop-menu">
+                    <button class="nav-link" data-target="about">About</button>
+                    <button class="nav-link" data-target="skills">Skills</button>
+                    <button class="nav-link" data-target="experience">Experience</button>
+                    <button class="nav-link" data-target="projects">Projects</button>
+                    <button class="btn btn-primary btn-sm" data-target="contact">Contact</button>
+                </div>
+                
+                <button class="btn btn-outline btn-sm mobile-menu-btn" data-target="contact">
+                    Menu
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <!-- Animated background elements -->
+            <div class="hero-bg-elements">
+                <div class="bg-particle bg-particle-1"></div>
+                <div class="bg-particle bg-particle-2"></div>
+                <div class="bg-particle bg-particle-3"></div>
+                <div class="bg-particle bg-particle-4"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-text">
+                            <div class="badge badge-primary">
+                                Available for Internships & Part-time
+                            </div>
+                            <h1 class="hero-title">
+                                Hi, I'm <span class="text-neon-green neon-glow animate-pulse">Sriram C</span>
+                            </h1>
+                            <h2 class="hero-subtitle">
+                                <span class="text-neon-blue neon-glow">Frontend Developer</span> & <span class="text-neon-pink neon-glow">UI/UX Enthusiast</span>
+                            </h2>
+                            <p class="hero-description">
+                                Computer Science student passionate about creating <span class="text-neon-green">beautiful user interfaces</span> and exploring <span class="text-neon-blue">full stack development</span>. Eager to learn and contribute to innovative projects.
+                            </p>
+                        </div>
+                        
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary btn-lg neon-button" data-target="projects">
+                                <span>View My Projects</span>
+                                <span class="text-neon-green">→</span>
+                            </button>
+                            <button class="btn btn-outline btn-lg btn-neon-pink" data-target="contact">
+                                Hire Me
+                            </button>
+                        </div>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-value text-neon-green neon-glow">Frontend</span>
+                                <span class="stat-label">Development</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-value text-neon-blue neon-glow">UI/UX</span>
+                                <span class="stat-label">Design</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-value text-neon-pink neon-glow">Full Stack</span>
+                                <span class="stat-label">Learning</span>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-languages">
+                            <span class="languages-label">Languages:</span>
+                            <div class="languages-badges">
+                                <span class="badge badge-neon-orange">Tamil</span>
+                                <span class="badge badge-neon-purple">English</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image">
+                        <div class="image-container">
+                            <div class="image-ring ring-1"></div>
+                            <div class="image-ring ring-2"></div>
+                            <div class="image-border border-1"></div>
+                            <div class="image-border border-2"></div>
+                            
+                            <img src="../src/assets/WhatsApp Image 2025-09-18 at 09.36.27_a46199f7.jpg" alt="Sriram C - Frontend Developer" class="profile-image">
+                            
+                            <div class="floating-particle particle-1"></div>
+                            <div class="floating-particle particle-2"></div>
+                            <div class="floating-particle particle-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-bg-effects">
+                <div class="bg-glow bg-glow-1"></div>
+                <div class="bg-glow bg-glow-2"></div>
+            </div>
+            
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        About <span class="text-neon-green neon-glow">Me</span>
+                    </h2>
+                    <p class="section-description">
+                        I'm a Computer Science student with a passion for <span class="text-neon-blue">frontend development</span> and a growing interest in 
+                        <span class="text-neon-pink"> full stack technologies</span>, <span class="text-neon-orange">networking</span>, and <span class="text-neon-purple">UI/UX design</span>.
+                    </p>
+                </div>
+                
+                <div class="about-cards">
+                    <div class="card neon-card hover-scale">
+                        <div class="card-header">
+                            <div class="card-icon icon-neon-green">💻</div>
+                            <h3 class="card-title">Frontend Development</h3>
+                        </div>
+                        <p class="card-text">
+                            Experienced in <span class="text-neon-green">HTML, CSS, and JavaScript</span> through internships. Passionate about creating 
+                            responsive and user-friendly web interfaces with modern frameworks.
+                        </p>
+                    </div>
+                    
+                    <div class="card neon-card hover-scale">
+                        <div class="card-header">
+                            <div class="card-icon icon-neon-blue">🌐</div>
+                            <h3 class="card-title">Full Stack Journey</h3>
+                        </div>
+                        <p class="card-text">
+                            Expanding my skills in backend technologies including <span class="text-neon-blue">Python and Java</span>. Interested in 
+                            building complete web applications and understanding system architecture.
+                        </p>
+                    </div>
+                    
+                    <div class="card neon-card hover-scale">
+                        <div class="card-header">
+                            <div class="card-icon icon-neon-pink">🎨</div>
+                            <h3 class="card-title">UI/UX Design</h3>
+                        </div>
+                        <p class="card-text">
+                            Keen interest in <span class="text-neon-pink">user experience design</span> and interface aesthetics. Learning design 
+                            principles and tools to create better user-centered solutions.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="about-details">
+                    <div class="card neon-card">
+                        <h3 class="text-center mb-6">
+                            My <span class="text-neon-green neon-glow">Learning</span> Journey
+                        </h3>
+                        <div class="journey-text">
+                            <p>
+                                As a Computer Science student, I've completed internships in <span class="text-neon-green">frontend development</span> where I gained 
+                                hands-on experience with web technologies. My curiosity extends beyond just frontend - I'm passionate 
+                                about <span class="text-neon-blue">networking concepts</span>, <span class="text-neon-orange">system design</span>, and the complete web development stack.
+                            </p>
+                            <p>
+                                I'm currently seeking <span class="text-neon-pink">internship and part-time opportunities</span> where I can apply my skills, 
+                                learn from experienced developers, and contribute to meaningful projects. My goal is to become 
+                                a well-rounded <span class="text-neon-purple">full stack developer</span> with strong design sensibilities and a deep understanding 
+                                of how technology can solve real-world problems.
+                            </p>
+                        </div>
+                        
+                        <div class="focus-areas">
+                            <div class="focus-column">
+                                <h4 class="text-neon-green neon-glow">Current Focus Areas</h4>
+                                <ul class="focus-list">
+                                    <li><span class="list-dot dot-neon-green"></span>Advanced JavaScript and modern frameworks</li>
+                                    <li><span class="list-dot dot-neon-blue"></span>Backend development with Python and Java</li>
+                                    <li><span class="list-dot dot-neon-pink"></span>Database design and management</li>
+                                    <li><span class="list-dot dot-neon-orange"></span>UI/UX design principles and tools</li>
+                                </ul>
+                            </div>
+                            <div class="focus-column">
+                                <h4 class="text-neon-blue neon-glow">Interests</h4>
+                                <ul class="focus-list">
+                                    <li><span class="list-dot dot-neon-purple"></span>Network protocols and architecture</li>
+                                    <li><span class="list-dot dot-neon-green"></span>System design and scalability</li>
+                                    <li><span class="list-dot dot-neon-blue"></span>Open source contributions</li>
+                                    <li><span class="list-dot dot-neon-pink"></span>Tech community involvement</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-bg-effects">
+                <div class="bg-glow bg-glow-3"></div>
+                <div class="bg-glow bg-glow-4"></div>
+            </div>
+
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Skills & <span class="text-neon-green neon-glow">Technologies</span>
+                    </h2>
+                    <p class="section-description">
+                        My current technical skills and the technologies I'm actively learning to expand my expertise.
+                    </p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="card neon-card">
+                        <h3 class="skill-category text-neon-green neon-glow">Frontend</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML/CSS</span>
+                                    <span class="skill-percent text-neon-green">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-green" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percent text-neon-blue">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-blue" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React</span>
+                                    <span class="skill-percent text-neon-pink">65%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-pink" data-width="65"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Responsive Design</span>
+                                    <span class="skill-percent text-neon-orange">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-orange" data-width="80"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card neon-card">
+                        <h3 class="skill-category text-neon-blue neon-glow">Backend & Languages</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent text-neon-purple">60%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-purple" data-width="60"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percent text-neon-green">55%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-green" data-width="55"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-percent text-neon-blue">50%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-blue" data-width="50"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git</span>
+                                    <span class="skill-percent text-neon-pink">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-pink" data-width="70"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card neon-card">
+                        <h3 class="skill-category text-neon-pink neon-glow">Design & Tools</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">UI/UX Concepts</span>
+                                    <span class="skill-percent text-neon-orange">65%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-orange" data-width="65"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Figma</span>
+                                    <span class="skill-percent text-neon-purple">60%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-purple" data-width="60"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code</span>
+                                    <span class="skill-percent text-neon-green">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-green" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Chrome DevTools</span>
+                                    <span class="skill-percent text-neon-blue">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress skill-progress-neon-blue" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-badges-section">
+                    <h3 class="tech-title">
+                        Technologies I <span class="text-neon-orange neon-glow">Work With</span>
+                    </h3>
+                    <div class="badges-container">
+                        <span class="badge badge-neon-green">HTML5</span>
+                        <span class="badge badge-neon-blue">CSS3</span>
+                        <span class="badge badge-neon-pink">JavaScript</span>
+                        <span class="badge badge-neon-orange">React</span>
+                        <span class="badge badge-neon-purple">Python</span>
+                        <span class="badge badge-neon-green">Java</span>
+                        <span class="badge badge-neon-blue">Git</span>
+                        <span class="badge badge-neon-pink">GitHub</span>
+                        <span class="badge badge-neon-orange">VS Code</span>
+                        <span class="badge badge-neon-purple">Figma</span>
+                        <span class="badge badge-neon-green">Bootstrap</span>
+                        <span class="badge badge-neon-blue">Tailwind CSS</span>
+                        <span class="badge badge-neon-pink">MySQL</span>
+                        <span class="badge badge-neon-orange">MongoDB</span>
+                        <span class="badge badge-neon-purple">REST APIs</span>
+                        <span class="badge badge-neon-green">JSON</span>
+                        <span class="badge badge-neon-blue">Responsive Design</span>
+                    </div>
+                </div>
+                
+                <div class="learning-badges-section">
+                    <h3 class="tech-title">
+                        Currently <span class="text-neon-purple neon-glow">Learning</span>
+                    </h3>
+                    <div class="badges-container">
+                        <span class="badge badge-outline badge-neon-purple">Node.js 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">Express.js 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">TypeScript 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">Vue.js 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">Django 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">AWS 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">Docker 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">GraphQL 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">Redux 📚</span>
+                        <span class="badge badge-outline badge-neon-purple">Next.js 📚</span>
+                    </div>
+                </div>
+                
+                <div class="card neon-card philosophy-card">
+                    <h3 class="text-neon-green neon-glow">Learning Philosophy</h3>
+                    <p>
+                        I believe in <span class="text-neon-blue">continuous learning</span> and hands-on practice. Each project is an opportunity 
+                        to deepen my understanding and pick up new technologies. I'm always eager to take on 
+                        challenges that push me outside my <span class="text-neon-pink">comfort zone</span>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Internship <span class="text-neon-green neon-glow">Experience</span>
+                    </h2>
+                    <p class="section-description">
+                        My hands-on learning journey through internships where I've gained practical experience 
+                        and contributed to real projects.
+                    </p>
+                </div>
+                
+                <div class="experience-timeline">
+                    <div class="card neon-card experience-card">
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <h3>Frontend Development Intern</h3>
+                                <p class="company text-neon-green">Tech Solutions Pvt Ltd</p>
+                                <p class="period">Jun 2024 - Aug 2024</p>
+                                <p class="location">Remote</p>
+                            </div>
+                            
+                            <div class="experience-details">
+                                <p class="description">
+                                    Developed responsive web components using HTML, CSS, and JavaScript. Collaborated with senior developers to implement user interface designs and learned modern development workflows including version control with Git.
+                                </p>
+                                
+                                <div class="achievements">
+                                    <h4>Key Achievements:</h4>
+                                    <ul>
+                                        <li>Built 5+ responsive web pages from design mockups</li>
+                                        <li>Improved page load speeds by optimizing CSS and images</li>
+                                        <li>Learned Agile development methodology</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="tech-tags">
+                                    <span class="badge badge-outline badge-neon-green">HTML5</span>
+                                    <span class="badge badge-outline badge-neon-blue">CSS3</span>
+                                    <span class="badge badge-outline badge-neon-pink">JavaScript</span>
+                                    <span class="badge badge-outline badge-neon-orange">Git</span>
+                                    <span class="badge badge-outline badge-neon-purple">Bootstrap</span>
+                                    <span class="badge badge-outline badge-neon-green">Figma</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card neon-card experience-card">
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <h3>Web Development Intern</h3>
+                                <p class="company text-neon-blue">StartupHub Incubator</p>
+                                <p class="period">Jan 2024 - May 2024</p>
+                                <p class="location">Hybrid</p>
+                            </div>
+                            
+                            <div class="experience-details">
+                                <p class="description">
+                                    Worked on frontend features for multiple startup projects. Gained experience in React framework and modern CSS techniques. Participated in code reviews and daily standup meetings.
+                                </p>
+                                
+                                <div class="achievements">
+                                    <h4>Key Achievements:</h4>
+                                    <ul>
+                                        <li>Contributed to 3 different project codebases</li>
+                                        <li>Implemented responsive design for mobile-first approach</li>
+                                        <li>Learned React hooks and component lifecycle</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="tech-tags">
+                                    <span class="badge badge-outline badge-neon-blue">React</span>
+                                    <span class="badge badge-outline badge-neon-pink">CSS3</span>
+                                    <span class="badge badge-outline badge-neon-orange">JavaScript</span>
+                                    <span class="badge badge-outline badge-neon-purple">GitHub</span>
+                                    <span class="badge badge-outline badge-neon-green">Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card neon-card experience-card">
+                        <div class="experience-content">
+                            <div class="experience-meta">
+                                <h3>UI/UX Design Intern</h3>
+                                <p class="company text-neon-pink">Creative Digital Agency</p>
+                                <p class="period">Sep 2023 - Dec 2023</p>
+                                <p class="location">On-site</p>
+                            </div>
+                            
+                            <div class="experience-details">
+                                <p class="description">
+                                    Assisted in creating wireframes and prototypes for client projects. Learned design thinking principles and user research methods. Worked with design tools and created style guides.
+                                </p>
+                                
+                                <div class="achievements">
+                                    <h4>Key Achievements:</h4>
+                                    <ul>
+                                        <li>Created wireframes for 10+ web pages</li>
+                                        <li>Conducted user research sessions</li>
+                                        <li>Developed understanding of design systems</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="tech-tags">
+                                    <span class="badge badge-outline badge-neon-pink">Figma</span>
+                                    <span class="badge badge-outline badge-neon-orange">Adobe XD</span>
+                                    <span class="badge badge-outline badge-neon-purple">Photoshop</span>
+                                    <span class="badge badge-outline badge-neon-green">HTML</span>
+                                    <span class="badge badge-outline badge-neon-blue">CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card neon-card looking-for-card">
+                    <h3 class="text-neon-green neon-glow">What I'm Looking For</h3>
+                    <p>I'm actively seeking internship and part-time opportunities where I can:</p>
+                    <div class="looking-for-grid">
+                        <ul class="looking-for-list">
+                            <li>Work with experienced developers</li>
+                            <li>Learn modern tech stacks</li>
+                            <li>Contribute to meaningful projects</li>
+                        </ul>
+                        <ul class="looking-for-list">
+                            <li>Gain full-stack experience</li>
+                            <li>Improve my coding skills</li>
+                            <li>Build professional network</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        My <span class="text-neon-green neon-glow">Projects</span>
+                    </h2>
+                    <p class="section-description">
+                        A collection of projects I've built during my internships and personal learning journey. 
+                        Each project represents growth in my development skills.
+                    </p>
+                </div>
+                
+                <div class="projects-featured">
+                    <h3 class="projects-section-title">Featured Projects</h3>
+                    <div class="projects-grid-featured">
+                        <div class="card neon-card project-card hover-scale">
+                            <div class="project-image">
+                                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop" alt="Personal Portfolio Website">
+                                <div class="project-category badge badge-neon-blue">Web Development</div>
+                            </div>
+                            <div class="project-content">
+                                <h3>Personal Portfolio Website</h3>
+                                <p>A responsive portfolio website built during my internship to showcase my skills and projects. Features smooth scrolling navigation, mobile-first design, and contact form functionality.</p>
+                                <div class="project-tech">
+                                    <span class="badge badge-outline badge-neon-green">HTML5</span>
+                                    <span class="badge badge-outline badge-neon-blue">CSS3</span>
+                                    <span class="badge badge-outline badge-neon-pink">JavaScript</span>
+                                    <span class="badge badge-outline badge-neon-orange">Bootstrap</span>
+                                </div>
+                                <div class="project-buttons">
+                                    <a href="#" class="btn btn-outline btn-sm btn-neon-green" target="_blank">Live Demo</a>
+                                    <a href="#" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">View Code</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card neon-card project-card hover-scale">
+                            <div class="project-image">
+                                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=400&fit=crop" alt="Student Grade Calculator">
+                                <div class="project-category badge badge-neon-pink">JavaScript App</div>
+                            </div>
+                            <div class="project-content">
+                                <h3>Student Grade Calculator</h3>
+                                <p>Interactive web application to calculate student grades and GPA. Includes input validation, local storage for data persistence, and clean user interface design.</p>
+                                <div class="project-tech">
+                                    <span class="badge badge-outline badge-neon-green">HTML</span>
+                                    <span class="badge badge-outline badge-neon-blue">CSS</span>
+                                    <span class="badge badge-outline badge-neon-pink">JavaScript</span>
+                                    <span class="badge badge-outline badge-neon-orange">Local Storage</span>
+                                </div>
+                                <div class="project-buttons">
+                                    <a href="#" class="btn btn-outline btn-sm btn-neon-green" target="_blank">Live Demo</a>
+                                    <a href="#" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">View Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="projects-learning">
+                    <h3 class="projects-section-title">Learning Projects</h3>
+                    <div class="projects-grid-learning">
+                        <div class="card neon-card project-card-small hover-scale">
+                            <div class="project-header">
+                                <h3>Restaurant Landing Page</h3>
+                                <span class="badge badge-neon-green">Frontend</span>
+                            </div>
+                            <p>Modern restaurant landing page with responsive design, image gallery, and menu showcase. Created as part of internship project to practice CSS Grid and Flexbox.</p>
+                            <div class="project-tech">
+                                <span class="badge badge-outline badge-neon-green">HTML5</span>
+                                <span class="badge badge-outline badge-neon-blue">CSS3</span>
+                                <span class="badge badge-outline badge-neon-pink">JavaScript</span>
+                                <span class="badge badge-outline badge-neon-orange">CSS Grid</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-green" target="_blank">Demo</a>
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">Code</a>
+                            </div>
+                        </div>
+                        
+                        <div class="card neon-card project-card-small hover-scale">
+                            <div class="project-header">
+                                <h3>Weather App</h3>
+                                <span class="badge badge-neon-blue">API Integration</span>
+                            </div>
+                            <p>Simple weather application that fetches data from a weather API. Features location-based weather updates, 5-day forecast, and responsive design for mobile devices.</p>
+                            <div class="project-tech">
+                                <span class="badge badge-outline badge-neon-green">HTML</span>
+                                <span class="badge badge-outline badge-neon-blue">CSS</span>
+                                <span class="badge badge-outline badge-neon-pink">JavaScript</span>
+                                <span class="badge badge-outline badge-neon-orange">Weather API</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-green" target="_blank">Demo</a>
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">Code</a>
+                            </div>
+                        </div>
+                        
+                        <div class="card neon-card project-card-small hover-scale">
+                            <div class="project-header">
+                                <h3>Todo List App</h3>
+                                <span class="badge badge-neon-pink">React App</span>
+                            </div>
+                            <p>Interactive todo list application with add, edit, delete, and mark complete functionality. Uses local storage to persist data and includes dark mode toggle.</p>
+                            <div class="project-tech">
+                                <span class="badge badge-outline badge-neon-pink">React</span>
+                                <span class="badge badge-outline badge-neon-blue">CSS3</span>
+                                <span class="badge badge-outline badge-neon-orange">Local Storage</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-green" target="_blank">Demo</a>
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">Code</a>
+                            </div>
+                        </div>
+                        
+                        <div class="card neon-card project-card-small hover-scale">
+                            <div class="project-header">
+                                <h3>University Club Website</h3>
+                                <span class="badge badge-neon-orange">Collaborative</span>
+                            </div>
+                            <p>Redesigned website for university coding club with event listings, member profiles, and resource sharing. Collaborative project with fellow students.</p>
+                            <div class="project-tech">
+                                <span class="badge badge-outline badge-neon-green">HTML5</span>
+                                <span class="badge badge-outline badge-neon-blue">CSS3</span>
+                                <span class="badge badge-outline badge-neon-pink">JavaScript</span>
+                                <span class="badge badge-outline badge-neon-orange">Bootstrap</span>
+                            </div>
+                            <div class="project-buttons">
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-green" target="_blank">Demo</a>
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card neon-card project-approach-card">
+                    <h3 class="text-neon-green neon-glow">Project Approach</h3>
+                    <p>
+                        Each project has been a learning opportunity where I've focused on writing clean code, 
+                        implementing responsive design, and following best practices. I document my learning 
+                        process and challenges faced in my GitHub repositories to track my growth as a developer.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-bg-effects">
+                <div class="bg-glow bg-glow-5"></div>
+                <div class="bg-glow bg-glow-6"></div>
+            </div>
+
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        Let's <span class="text-neon-green neon-glow">Connect</span>
+                    </h2>
+                    <p class="section-description">
+                        I'm actively looking for <span class="text-neon-blue">internship and part-time opportunities</span>. If you have a project 
+                        or opportunity that matches my skills, I'd love to hear from you!
+                    </p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-section-block">
+                            <h3 class="text-neon-blue neon-glow">Contact Information</h3>
+                            <div class="contact-items">
+                                <div class="contact-item neon-card hover-scale">
+                                    <div class="contact-icon icon-neon-green">📧</div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Email</p>
+                                        <p class="contact-value">sriram.c@email.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item neon-card hover-scale">
+                                    <div class="contact-icon icon-neon-blue">📱</div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Phone</p>
+                                        <p class="contact-value">+91 8608052497</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item neon-card hover-scale">
+                                    <div class="contact-icon icon-neon-pink">📍</div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Location</p>
+                                        <p class="contact-value">Tamil Nadu, India</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item neon-card hover-scale">
+                                    <div class="contact-icon icon-neon-orange">🎓</div>
+                                    <div class="contact-details">
+                                        <p class="contact-label">Status</p>
+                                        <p class="contact-value">Computer Science Student</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-section-block">
+                            <h3 class="text-neon-pink neon-glow">Find Me Online</h3>
+                            <div class="social-links">
+                                <a href="https://linkedin.com/in/sriram-c" class="btn btn-outline btn-sm btn-neon-green" target="_blank">LinkedIn</a>
+                                <a href="https://github.com/sriram-c" class="btn btn-outline btn-sm btn-neon-blue" target="_blank">GitHub</a>
+                                <a href="https://twitter.com/sriram_c" class="btn btn-outline btn-sm btn-neon-pink" target="_blank">Twitter</a>
+                                <a href="#" class="btn btn-outline btn-sm btn-neon-orange" target="_blank">Portfolio</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-section-block">
+                            <h3 class="text-neon-orange neon-glow">Resume</h3>
+                            <p class="resume-text">Download my resume to learn more about my education, internships, and technical skills.</p>
+                            <a href="../src/assets/resume1.pdf" class="btn btn-primary neon-button" download>Download Resume</a>
+                        </div>
+                        
+                        <div class="contact-section-block">
+                            <h3 class="text-neon-purple neon-glow">Availability</h3>
+                            <div class="availability-list">
+                                <div class="availability-item">
+                                    <div class="availability-indicator indicator-neon-green"></div>
+                                    <span>Available for internships</span>
+                                </div>
+                                <div class="availability-item">
+                                    <div class="availability-indicator indicator-neon-blue"></div>
+                                    <span>Open to part-time opportunities</span>
+                                </div>
+                                <div class="availability-item">
+                                    <div class="availability-indicator indicator-neon-pink"></div>
+                                    <span>Remote work friendly</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card neon-card contact-form-card">
+                        <h3 class="text-neon-green neon-glow">Send Me a Message</h3>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="your.email@example.com" class="form-input">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required placeholder="Tell me about the opportunity or project..." rows="4" class="form-textarea"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full neon-button">
+                                <span>Send Message</span>
+                                <span class="text-neon-green">→</span>
+                            </button>
+                        </form>
+                        
+                        <div class="quick-response">
+                            <h4 class="text-neon-blue neon-glow">Quick Response</h4>
+                            <p>I typically respond to messages within 24-48 hours. For urgent inquiries, feel free to reach out via <span class="text-neon-green">LinkedIn</span> or <span class="text-neon-blue">email</span> directly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-avatar">SC</div>
+                    <span>© 2024 Sriram C. All rights reserved.</span>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Blog</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
